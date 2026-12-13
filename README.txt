@@ -37,3 +37,6 @@
 
 Проверено у Claude на Linux (программный рендер): сохранение и загрузка, вход и облако на тестовом сервере.
 На настоящем телефоне и в Windows не запускалось. Лицензии моделей и текстур: CREDITS.txt.
+
+Сборки всех версий (APK, Windows, исходники): https://github.com/Drakkkkon/maymani/tree/archives/marscolony
+Страница версий: https://drakkkkon.github.io/maymani/marscolony.html
